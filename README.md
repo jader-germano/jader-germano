@@ -9,12 +9,12 @@ Remote-friendly · open to **international contract / PJ** engagements
 
 - Build regulated, production systems for Brazilian public-sector and B2B clients (LGPD-aware, audit-friendly)
 - Full-stack delivery: APIs, web UIs, CI/CD, observability, self-hosted Kubernetes when it matters
-- Platform work at [JPGLabs](https://jpglabs.com.br) — operator dashboard, finance integrations, multi-provider AI tooling
+- Platform work at JPGLabs — operator dashboard, finance integrations, multi-provider AI tooling
 
 **Background**
 
-- ~8 years across **TSE**, TCU, Anatel — high-compliance Java/Spring environments
-- Open-source: [GoBarber](https://github.com/jader-germano) stack (archived study repos; active work moved to GitLab)
+- 10 years in high-compliance Java/Spring environments — federal judiciary, federal audit authority, federal telecom regulator, federal public banking
+- Open-source: archived study repos here; active work moved to GitLab
 - Native iOS/macOS experiments: SwiftUI study planner (pinned below)
 
 **Active development** lives on **GitLab** (canonical):  
@@ -27,8 +27,7 @@ This GitHub profile is a **showcase + hiring entry point**. Archived repos stay 
 **Contact**
 
 - Email: [jader@jpglabs.com.br](mailto:jader@jpglabs.com.br)
-- Portfolio: [jader.jpglabs.com.br](https://jader.jpglabs.com.br)
-- LinkedIn: add your URL here when ready
+- LinkedIn: [linkedin.com/in/jader-germano](https://www.linkedin.com/in/jader-germano)
 
 **Availability:** remote contract · part-time or project-based · EN / pt-BR
 
